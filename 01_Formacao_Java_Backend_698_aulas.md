@@ -1,18 +1,3 @@
-# Formação Java Backend — do fundamento à arquitetura de software
-
-**Trilha de aulas para desenvolvedores Java com experiência profissional, em preparação para entrevistas sênior e evolução para arquitetura.**
-
-Base: material original de revisão fornecido pelo estudante. A ordem, os 25 capítulos, os 698 itens e as referências existentes foram preservados. Cada item ganhou um cenário ou atividade específica para desenvolver raciocínio técnico, não apenas decorar uma definição.
-
-## Como estudar
-
-- Cada aula possui um código estável `capítulo.aula` e pode ser estudada em uma conversa ou branch independente.
-- **Conceito e fundamento:** síntese técnica original; ponto de partida para a explicação do professor.
-- **Aplicação e atividade:** cenário individual, experimento ou problema de design. São propostas de estudo, não resultados de testes já executados.
-- **Verificação de domínio:** ao terminar cada atividade, explique o mecanismo, o resultado esperado, uma limitação e, quando aplicável, uma alternativa. Em aulas de revisão, sintetize e responda como em entrevista.
-- Execute os exemplos em ambiente de desenvolvimento, com Java 17 como base de compatibilidade quando pertinente e Java 21/25 para recursos mais recentes, conforme o tópico. Recursos dependentes de versão, banco ou infraestrutura devem ser conferidos na documentação correspondente. Exemplos de comandos e fragmentos não são aplicações completas.
-- Use o arquivo `02_Instrucoes_do_professor_Java.md` para condução interativa: explicação aprofundada, exemplos, exercício, avaliação, revisão e handoff entre branches.
-
 <a id="sumario-geral"></a>
 
 ## Sumário Geral
